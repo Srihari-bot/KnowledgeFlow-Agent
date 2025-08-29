@@ -343,16 +343,11 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 - **LangChain** for document processing utilities
 - **FAISS** for efficient vector similarity search
 
-## 📞 Support
 
-For questions, issues, or feature requests:
-
-1. Check existing [Issues](https://github.com/your-repo/issues)
-2. Create a new issue with detailed description
-3. For urgent matters, contact the maintainer
 
 ---
 
 **Built with ❤️ for better document workflows**
+
 
 *Transform your document analysis with AI - faster, smarter, and more accessible than ever before!*
