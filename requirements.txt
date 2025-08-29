@@ -1,0 +1,36 @@
+# Rag.py
+streamlit==1.32.0
+PyMuPDF>=1.23.0  # for fitz
+python-dotenv==1.0.0
+groq>=0.4.0
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-core>=0.1.10
+langchain-text-splitters>=0.0.1
+langchain-huggingface>=0.0.1  # Updated package for HuggingFaceEmbeddings
+faiss-cpu>=1.7.4
+tiktoken>=0.5.1
+Pillow>=10.0.0
+pytesseract>=0.3.10
+pdfplumber>=0.10.3
+numpy>=1.24.0
+huggingface-hub>=0.19.0
+sentence-transformers>=2.2.2 
+requests==2.31.0 
+
+# mail.py
+google-generativeai==0.3.2
+
+# mcp.py
+google-generativeai==0.3.2
+flask==2.3.2
+werkzeug==2.3.2
+flask-cors==3.0.10
+python-dotenv==1.0.1
+
+# GitHub integration
+PyGithub>=1.59.0
+requests-oauthlib>=1.3.1
+streamlit-oauth>=0.1.0
+
+PyPDF2==3.0.1
